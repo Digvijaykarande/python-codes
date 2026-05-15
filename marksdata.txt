@@ -1,0 +1,4 @@
+1~Shruti Argade~Operating Systame~A
+2~Abhishek Kadam~Compuer Networks~B 
+3~Aditya Pawar~Java Programming~A
+1~Shruti Argade~Java Programming~AB

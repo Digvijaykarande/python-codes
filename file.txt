@@ -1,0 +1,11 @@
+*Design and implement a Stack Abstract Data Type (ADT) in Python that supports the following operations:*
+
+*push(item) –* Insert an element onto the top of the stack.
+*pop()* – Remove and return the top element of the stack.
+*peek()* – Return the top element without removing it.
+*is_empty()* – Check if the stack is empty.
+*size()* – Return the number of elements in the stack.
+The stack should follow the Last-In-First-Out (LIFO) principle. Implement the stack using a Python list internally,
+ensuring proper error handling for invalid operations (e.g., popping from an empty stack).
+
+*Read Problem Statement carefully*
